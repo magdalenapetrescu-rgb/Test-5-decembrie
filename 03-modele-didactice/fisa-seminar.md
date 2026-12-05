@@ -22,6 +22,7 @@ Un elev a redactat un răspuns la o cerință de argumentare. Profesorul îi spu
 - [ ] Am identificat o limită a feedbackului inițial.
 - [ ] Am formulat un răspuns alternativ.
 - [ ] Am formulat o sugestie concretă de îmbunătățire.
+- [ ] Adaugam o intrebare de reflecție.
 
 ## Reper bibliografic
 
